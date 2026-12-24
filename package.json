@@ -50,7 +50,7 @@
 		]
 	},
 	"devDependencies": {
-		"@n8n/node-cli": "^0.50.0",
+		"@n8n/node-cli": "^1.7.4",
 		"eslint": "9.39.5",
 		"lefthook": "^2.1.14",
 		"n8n-workflow": "*",
